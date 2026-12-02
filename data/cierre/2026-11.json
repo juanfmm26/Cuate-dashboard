@@ -1,0 +1,27 @@
+{
+  "ventas": 10331.26,
+  "divisas": 1418.55,
+  "ventas_ajustadas": 8994.35,
+  "gastos": 6547.96,
+  "ganancia": 2446.39,
+  "margen": 27.2,
+  "deudas": [
+    {
+      "acreedor": "Confiaca",
+      "usd": 276
+    },
+    {
+      "acreedor": "Disprocar",
+      "usd": 270,
+      "nota": "Pollo en inventario"
+    },
+    {
+      "acreedor": "Condominio",
+      "usd": 180,
+      "meses": 4,
+      "cuota": 45
+    }
+  ],
+  "remanente": 1720.39,
+  "estado": "Preliminar: ventas sin conciliar con Excel y tasas BCV sin verificación independiente."
+}
